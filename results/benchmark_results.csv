@@ -1,0 +1,4 @@
+﻿Method,Time,RAM
+Pandas,1.214,218.523
+Chunk,1.419,106.89
+Dask,1.33,1200.53
